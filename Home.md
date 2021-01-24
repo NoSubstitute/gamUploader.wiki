@@ -1,6 +1,6 @@
 Welcome to the gamUploader wiki!
 
-# Instructions for the admin to prepare gamUploader.
+# Instructions on how to prepare & package gamUploader.
 
 ## The Google Workspace superadmin needs to prepare the gamUploader package before distributing to users.
 
