@@ -2,9 +2,9 @@ Welcome to the gamUploader wiki!
 
 # Instructions for the admin to prepare gamUploader.
 
-## Instructions for the admin to prepare the gamUploader package before distributing to users.
+## The Google Workspace superadmin needs to prepare the gamUploader package before distributing to users.
 
-You must already have a working GAMADV-XTD3 setup, with at least version 5.25.xx.
+You must already have a working [GAMADV-XTD3](https://github.com/taers232c/GAMADV-XTD3/wiki) setup, with at least version 5.25.xx.
 It doesn't matter if you run your admin GAMADV-XTD3 in Windows, Linux, Mac or Cloud Shell, but the compiled/gamUploader.exe is built for 64-bit Windows 10, so your users need to be on a recent Windows 10, unless another version of gamUploader is released, compatible with other OSs.
 
 ### A. Preparing a limited oauth2service.json.
@@ -50,13 +50,13 @@ It doesn't matter if you run your admin GAMADV-XTD3 in Windows, Linux, Mac or Cl
 
 
 ### C. Preparing the gamUploader package.
-1. Create a C:\gamUploader folder on your disk. Download the content of the gamUploader dir, from here, to your local C:\gamUploader folder.
+1. Create a C:\gamUploader folder on your disk. Download the content of the setup dir, from here, to your local C:\gamUploader folder.
 
 1. Copy the newly created limited oauth2.txt and oauth2service.json files to the C:\gamUploader folder.
 
 2. Download the [compiled/gamUploader.exe](https://github.com/NoSubstitute/gamUploader/blob/main/compiled/gamUploader.exe) file to the C:\gamUploader folder. Or compile your own version, from these instructions.
 
-3. You are now ready to distribute the gamUploader folder, and you can either push the Office file association through the MDM of your choice, or instruct the user to run the .reg file in the association dir after editing C:\gamUploader\gamUploader.bat, according to the instructions.
+3. You are now ready to distribute the gamUploader folder, and you can either push the Office file association through the MDM of your choice, or instruct the user to run the .reg file in the association dir after editing C:\gamUploader\gamUploader.bat, according to [these instructions](https://github.com/NoSubstitute/gamUploader/wiki/Compile-gamUploader).
 
 4. Screenshotted versions of the Office file icons are included with the package in the dir gamUploader\icons, and referred to in the .reg file.
 
