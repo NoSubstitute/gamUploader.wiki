@@ -65,3 +65,5 @@ It doesn't matter if you run your admin GAMADV-XTD3 in Windows, Linux, Mac or Cl
 6. You will most likely need to provide some instructions for your users, and I have included my default instructions in the file [WinRAR-SFX-Instructions_for_users-Must_be_edited_if_used.txt](https://github.com/NoSubstitute/gamUploader/blob/main/WinRAR-SFX-Instructions_for_users-Must_be_edited_if_used.txt), which is actually a copy of the RAR SFX command script, and can be inserted there in its entirety. Use and edit as you like, but keep the licence content referring to me as is. Do edit the last bit which refers to your organisation.
 
 7. It's perfectly fine to give your users less information, as some of what I have included is fairly technical, and mainly for your purposes.
+
+8. Do note that the code is only verified to work on recent Windows 10, and will not necessarily work on other versions of Windows. Also, MS Windows Defender doesn't like Python exe-files, so it will most definitely warn and try to quarantine the file. :-)
