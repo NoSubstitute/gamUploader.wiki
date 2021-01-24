@@ -50,13 +50,13 @@ It doesn't matter if you run your admin GAMADV-XTD3 in Windows, Linux, Mac or Cl
 
 
 ### C. Preparing the gamUploader package.
-1. Create a C:\gamUploader folder on your disk. Download the content of the setup dir, from here, to your local C:\gamUploader folder.
+1. Create a C:\gamUploader folder on your disk. Download the content of the [setup](https://github.com/NoSubstitute/gamUploader/tree/main/setup) dir, from here, to your local C:\gamUploader folder.
 
 1. Copy the newly created limited oauth2.txt and oauth2service.json files to the C:\gamUploader folder.
 
-2. Download the [compiled/gamUploader.exe](https://github.com/NoSubstitute/gamUploader/blob/main/compiled/gamUploader.exe) file to the C:\gamUploader folder. Or compile your own version, from these instructions.
+2. Download the [compiled/gamUploader.exe](https://github.com/NoSubstitute/gamUploader/blob/main/compiled/gamUploader.exe) file to the C:\gamUploader folder. Or compile your own version, from [these instructions](https://github.com/NoSubstitute/gamUploader/wiki/Compile-your-own-gamUploader-(optional)).
 
-3. You are now ready to distribute the gamUploader folder, and you can either push the Office file association through the MDM of your choice, or instruct the user to run the .reg file in the association dir after editing C:\gamUploader\gamUploader.bat, according to [these instructions](https://github.com/NoSubstitute/gamUploader/wiki/Compile-your-own-gamUploader-(optional)).
+3. You are now ready to distribute the C:\gamUploader folder, and you can either push the Office file association through the MDM of your choice, or instruct the user to run the [.reg file in the association dir]((https://github.com/NoSubstitute/gamUploader/blob/main/setup/association/gamUploader_association.reg)) after editing C:\gamUploader\gamUploader.bat, according to your given instructions. (I suggest something along the lines of what I say in 6. below.)
 
 4. Screenshotted versions of the Office file icons are included with the package in the dir gamUploader\icons, and referred to in the .reg file.
 
