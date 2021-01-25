@@ -1,4 +1,4 @@
-Download/Copy the content of the source dir to local Windows 10 device with Python installed.
+Go to the source dir on a local Windows 10 device with Python installed.
 
 Open a terminal window and run the windows-build.bat file.
 
